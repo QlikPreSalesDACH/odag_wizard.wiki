@@ -1,5 +1,5 @@
 1. Create a new folder in the following location with your new data source name without any spaces: `C:\Program Files\Qlik\Sense\Client\odag_wizard\config\MY_DATA_SOURCE_NAME`
-![Step 1a](/img/guide/New Data Source 1.PNG)
+![Step 1a](/img/guide/New%20Data%20Source%201.PNG)
 ![Step 1b](/img/guide/New Data Source 2.PNG)
 
 2. Copy the text files `Subs.txt` and `Trace.txt` from the `odag_wizard\config\SQL` folder and paste them into the folder you just created in Step 1
