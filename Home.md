@@ -1,1 +1,1 @@
-[Adding Data Sources](https://github.com/QlikPreSalesDACH/odag_wizard/wiki/Adding-New-Data-Sources)
+[Adding New Data Sources](https://github.com/QlikPreSalesDACH/odag_wizard/wiki/Adding-New-Data-Sources)
