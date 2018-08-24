@@ -11,7 +11,7 @@
 ![Step 3b](https://github.com/QlikPreSalesDACH/odag_wizard/blob/master/img/guide/New%20Data%20Source%206.PNG)
 
 4. Edit the `C:\Program Files\Qlik\Sense\Client\odag_wizard\config\config.json` file
-to include your new data source. ** Ensure you use the same name as the folder you created in Step 1! **
+to include your new data source. **Ensure you use the same name as the folder you created in Step 1!**
 ![Step 4a](https://github.com/QlikPreSalesDACH/odag_wizard/blob/master/img/guide/New%20Data%20Source%207.PNG)
 ![Step 4b](https://github.com/QlikPreSalesDACH/odag_wizard/blob/master/img/guide/New%20Data%20Source%208.PNG)
 
